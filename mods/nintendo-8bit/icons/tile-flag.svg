@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Goal Flagpole -->
+  <rect x="11" y="0" width="3" height="3" fill="#4cd964"/>
+  <rect x="12" y="3" width="2" height="13" fill="#d8d8e8"/>
+  <rect x="4" y="3" width="8" height="5" fill="#e62429"/>
+  <rect x="5" y="4" width="3" height="2" fill="#ffde59"/>
+</svg>

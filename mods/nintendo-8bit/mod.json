@@ -1,0 +1,23 @@
+{
+  "place": "none",
+  "title": "Nintendo 8-bit UI",
+  "overlay": {
+    "kind": "dialog",
+    "width": 660,
+    "height": 490
+  },
+  "palette": [
+    {
+      "title": "Mario Level Editor (編輯 8-bit 關卡)",
+      "command": "mod.open",
+      "args": { "name": "nintendo-8bit" },
+      "words": "mario level stage editor 關卡 瑪利歐"
+    },
+    {
+      "title": "Toggle Mario Stage Strip (開關關卡舞台)",
+      "command": "layout.toggle",
+      "args": { "id": "stage-bar" },
+      "words": "mario stage toggle 關卡 舞台"
+    }
+  ]
+}

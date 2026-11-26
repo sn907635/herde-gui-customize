@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Mario Standing/Resting (Idle) -->
+  <!-- Red Cap -->
+  <rect x="5" y="2" width="5" height="2" fill="#e62429"/>
+  <rect x="4" y="4" width="8" height="2" fill="#e62429"/>
+  <rect x="7" y="2" width="2" height="2" fill="#ffffff"/>
+  <!-- Hair & Face -->
+  <rect x="4" y="6" width="2" height="2" fill="#6b3e18"/>
+  <rect x="6" y="6" width="5" height="2" fill="#ffcc99"/>
+  <rect x="9" y="6" width="1" height="1" fill="#181828"/>
+  <rect x="5" y="8" width="6" height="2" fill="#ffcc99"/>
+  <rect x="8" y="8" width="3" height="1" fill="#4a2810"/>
+  <!-- Red Shirt & Arms -->
+  <rect x="3" y="10" width="10" height="2" fill="#e62429"/>
+  <rect x="2" y="11" width="2" height="2" fill="#ffcc99"/>
+  <rect x="12" y="11" width="2" height="2" fill="#ffcc99"/>
+  <!-- Blue Overalls -->
+  <rect x="5" y="10" width="6" height="4" fill="#2058e8"/>
+  <rect x="6" y="11" width="1" height="1" fill="#ffde59"/>
+  <rect x="9" y="11" width="1" height="1" fill="#ffde59"/>
+  <!-- Boots -->
+  <rect x="4" y="14" width="3" height="2" fill="#6b3e18"/>
+  <rect x="9" y="14" width="3" height="2" fill="#6b3e18"/>
+</svg>

@@ -1,0 +1,115 @@
+{
+  "id": "root",
+  "type": "column",
+  "titlebar": "none",
+  "traffic_lights": [12, 16],
+  "theme": "nintendo-8bit",
+  "font": "JetBrains Mono",
+  "font_size": 14,
+  "ui_font": "JetBrains Mono",
+  "background": "#10101e",
+  "terminal_padding": [12, 10],
+  "terminal_opacity": 1.0,
+  "preview": "layouts/nintendo-8bit.svg",
+  "children": [
+    {
+      "id": "hud-bar",
+      "type": "block",
+      "size": { "px": 44 },
+      "window_drag": true,
+      "content": { "mod": "nintendo-8bit", "props": { "role": "hud" } }
+    },
+    {
+      "id": "stage-bar",
+      "type": "block",
+      "size": { "px": 78 },
+      "content": { "mod": "nintendo-8bit", "props": { "role": "stage" } }
+    },
+    {
+      "id": "console-body",
+      "type": "row",
+      "divider": { "width": 2, "color": "#4a4a78", "hover": "#ffde59" },
+      "children": [
+        {
+          "id": "sidebar",
+          "type": "column",
+          "size": { "px": 244 },
+          "min": 180,
+          "max": 420,
+          "background": "chrome",
+          "divider": { "width": 2, "color": "#4a4a78" },
+          "children": [
+            {
+              "id": "worlds",
+              "type": "block",
+              "size": { "weight": 1 },
+              "min": 110,
+              "content": { "mod": "nintendo-8bit", "props": { "role": "spaces" } }
+            },
+            {
+              "id": "party",
+              "type": "block",
+              "size": { "weight": 1 },
+              "min": 110,
+              "content": { "mod": "nintendo-8bit", "props": { "role": "agents" } }
+            }
+          ]
+        },
+        {
+          "id": "stage-row",
+          "type": "row",
+          "padding": 8,
+          "gap": 8,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 8,
+                  "radius": 0,
+                  "background": "background",
+                  "lone": true,
+                  "border": { "width": 2, "color": "#4a4a78" },
+                  "focus": { "width": 3, "color": "#ffde59" },
+                  "header": {
+                    "content": { "mod": "nintendo-8bit", "props": { "role": "pane" } },
+                    "height": 30,
+                    "position": "top",
+                    "reveal": "always"
+                  }
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "hidden": true,
+              "size": { "px": 360 },
+              "min": 260,
+              "max": 800,
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "active": "files",
+                  "children": [
+                    { "id": "files", "type": "block", "content": { "mod": "files" } },
+                    { "id": "changes", "type": "block", "content": { "mod": "changes" } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "controller-bar",
+      "type": "block",
+      "size": { "px": 30 },
+      "content": { "mod": "nintendo-8bit", "props": { "role": "footer" } }
+    }
+  ]
+}

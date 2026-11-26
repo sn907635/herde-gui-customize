@@ -1,0 +1,18 @@
+{
+  "place": "none",
+  "title": "Windows Themes",
+  "focusable": true,
+  "overlay": {
+    "kind": "dialog",
+    "width": 500,
+    "height": 600
+  },
+  "palette": [
+    {
+      "title": "Windows Themes (Win95 - Win11 主題切換)",
+      "command": "mod.open",
+      "args": { "name": "win-themes" },
+      "words": "windows theme win95 win98 win2000 winxp win7 win8 win10 win11 主題 切換"
+    }
+  ]
+}

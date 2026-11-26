@@ -1,0 +1,25 @@
+{
+  "place": "none",
+  "title": "Agent Quota",
+  "focusable": true,
+  "overlay": {
+    "kind": "window",
+    "key": "agent-quota",
+    "width": 580,
+    "height": 0.85
+  },
+  "palette": [
+    {
+      "title": "Agent Quota & Usage (Codex / Antigravity / Claude)",
+      "command": "mod.open",
+      "args": { "name": "agent-quota" },
+      "words": "quota usage codex antigravity claude rate limit 用量 額度"
+    },
+    {
+      "title": "Open Agent Quota in Right Pane",
+      "command": "pane.split",
+      "args": { "direction": "right", "mod": "agent-quota" },
+      "words": "quota usage pane split 用量 額度"
+    }
+  ]
+}

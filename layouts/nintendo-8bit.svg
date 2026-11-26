@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" shape-rendering="crispEdges">
+  <!-- CRT Night Sky Background -->
+  <rect width="320" height="200" fill="#10101e"/>
+  <!-- Top HUD Bar -->
+  <rect x="0" y="0" width="320" height="22" fill="#161628"/>
+  <rect x="0" y="21" width="320" height="2" fill="#e62429"/>
+  <!-- Famicom Badge -->
+  <rect x="6" y="5" width="12" height="12" fill="#e62429"/>
+  <rect x="8" y="7" width="8" height="4" fill="#ffde59"/>
+  <!-- Stage Tabs -->
+  <rect x="26" y="5" width="44" height="12" fill="#3c2230" stroke="#ffde59" stroke-width="1.5"/>
+  <rect x="31" y="9" width="26" height="4" fill="#f8f8f0"/>
+  <rect x="74" y="5" width="40" height="12" fill="#1c1c34" stroke="#4a4a78" stroke-width="1"/>
+  <rect x="79" y="9" width="24" height="4" fill="#b8b8d0"/>
+  <!-- HUD Coins / Controls -->
+  <rect x="234" y="7" width="6" height="8" fill="#ffde59"/>
+  <rect x="244" y="9" width="20" height="4" fill="#4cd964"/>
+  <rect x="290" y="6" width="8" height="8" fill="#262644" stroke="#4a4a78" stroke-width="1"/>
+  <rect x="301" y="6" width="8" height="8" fill="#262644" stroke="#4a4a78" stroke-width="1"/>
+  <rect x="310" y="6" width="8" height="8" fill="#e62429"/>
+
+  <!-- Left Sidebar (World & Party) -->
+  <rect x="0" y="23" width="68" height="161" fill="#161628"/>
+  <rect x="67" y="23" width="2" height="161" fill="#4a4a78"/>
+  <rect x="6" y="29" width="56" height="6" fill="#ffde59"/>
+  <rect x="6" y="40" width="56" height="14" fill="#3c2230" stroke="#ffde59" stroke-width="1"/>
+  <rect x="10" y="45" width="4" height="4" fill="#ffde59"/>
+  <rect x="18" y="45" width="34" height="4" fill="#f8f8f0"/>
+  <rect x="6" y="58" width="56" height="14" fill="#1c1c34" stroke="#4a4a78" stroke-width="1"/>
+  <rect x="18" y="63" width="30" height="4" fill="#b8b8d0"/>
+  <!-- RPG Party Box -->
+  <rect x="6" y="102" width="56" height="72" fill="#0b0b12" stroke="#f8f8f0" stroke-width="1.5"/>
+  <rect x="10" y="107" width="34" height="4" fill="#3cbcfc"/>
+  <rect x="10" y="117" width="48" height="10" fill="#1c1c34"/>
+  <rect x="13" y="120" width="5" height="5" fill="#ffde59"/>
+  <rect x="22" y="120" width="28" height="4" fill="#f8f8f0"/>
+  <rect x="10" y="131" width="48" height="10" fill="#1c1c34"/>
+  <rect x="13" y="134" width="5" height="5" fill="#4cd964"/>
+  <rect x="22" y="134" width="28" height="4" fill="#b8b8d0"/>
+
+  <!-- Main Stage Terminal Pane -->
+  <rect x="75" y="29" width="239" height="149" fill="#0b0b12" stroke="#ffde59" stroke-width="2"/>
+  <rect x="77" y="31" width="235" height="14" fill="#1c1c34"/>
+  <rect x="81" y="36" width="6" height="5" fill="#e62429"/>
+  <rect x="91" y="36" width="76" height="4" fill="#f8f8f0"/>
+  <rect x="284" y="34" width="8" height="8" fill="#262644"/>
+  <rect x="294" y="34" width="8" height="8" fill="#262644"/>
+  <rect x="303" y="34" width="8" height="8" fill="#e62429"/>
+  <!-- Pixel Terminal Lines -->
+  <rect x="84" y="54" width="90" height="4" fill="#4cd964"/>
+  <rect x="84" y="64" width="140" height="4" fill="#f8f8f0"/>
+  <rect x="84" y="74" width="110" height="4" fill="#3cbcfc"/>
+  <rect x="84" y="84" width="8" height="6" fill="#ffde59"/>
+
+  <!-- Bottom NES Controller Footer -->
+  <rect x="0" y="184" width="320" height="16" fill="#161628"/>
+  <rect x="0" y="184" width="320" height="2" fill="#4a4a78"/>
+  <rect x="8" y="188" width="10" height="8" fill="#d8d8e8"/>
+  <rect x="24" y="190" width="50" height="4" fill="#ffde59"/>
+  <rect x="260" y="189" width="20" height="6" fill="#262644" stroke="#4a4a78" stroke-width="1"/>
+  <rect x="288" y="188" width="8" height="8" fill="#e62429"/>
+  <rect x="300" y="188" width="8" height="8" fill="#e62429"/>
+</svg>

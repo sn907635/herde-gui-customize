@@ -1,0 +1,18 @@
+{
+  "place": "none",
+  "title": "Visual Split Pane",
+  "focusable": true,
+  "overlay": {
+    "kind": "dialog",
+    "width": 580,
+    "height": 580
+  },
+  "palette": [
+    {
+      "title": "Visual Split Pane (視覺化分割視窗)",
+      "command": "mod.open",
+      "args": { "name": "split-picker" },
+      "words": "split pane visual layout divide 分割 視窗"
+    }
+  ]
+}

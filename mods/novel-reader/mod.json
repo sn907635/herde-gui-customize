@@ -1,0 +1,25 @@
+{
+  "place": "none",
+  "title": "Novel Reader",
+  "focusable": true,
+  "overlay": {
+    "kind": "window",
+    "key": "novel-reader",
+    "width": 720,
+    "height": 0.85
+  },
+  "palette": [
+    {
+      "title": "Novel Reader (線上小說閱讀器)",
+      "command": "mod.open",
+      "args": { "name": "novel-reader" },
+      "words": "novel book reader browser 小說 閱讀器"
+    },
+    {
+      "title": "Open Novel Reader in Right Pane",
+      "command": "pane.split",
+      "args": { "direction": "right", "mod": "novel-reader" },
+      "words": "novel split pane 小說"
+    }
+  ]
+}
